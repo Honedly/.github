@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d2e,50:147a59,100:1d9e75&height=200&section=header&text=Honedly&fontColor=ffffff&fontSize=66&fontAlignY=38&desc=High-protein%20meal%20%26%20fitness%2C%20coached%20by%20AI&descSize=18&descAlignY=60&animation=fadeIn" alt="Honedly" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d2e,50:147a59,100:1d9e75&height=200&section=header&text=Honedly&fontColor=ffffff&fontSize=66&fontAlignY=38&desc=High-protein%20meal%20and%20fitness%2C%20coached%20by%20AI&descSize=18&descAlignY=60&animation=fadeIn" alt="Honedly" />
 
 **Eat enough protein. Train consistently. Actually see progress.**
 
